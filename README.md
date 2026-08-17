@@ -215,14 +215,21 @@ Anti-Theft-Locker/
 ├── src/
 │   └── anti_theft_locker.ino
 │
+├── circuit_diagram/
+│   └── anti_theft_locker_circuit.png
+│
+├── docs/
+│   └── project_documentation.md
+│
+├── simulation/
+│   └── wokwi_simulation_link.txt
+│
 ├── screenshots/
 │   ├── 01_wokwi_complete_circuit.png
 │   ├── 02_access_granted.png
 │   ├── 03_access_denied.png
 │   ├── 04_security_alert.png
 │   └── 05_lcd_security_alert.png
-│
-├── docs/
 │
 └── README.md
 ```

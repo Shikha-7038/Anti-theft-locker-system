@@ -382,7 +382,7 @@ Anti-Theft-Locker/
 │   └── wokwi_simulation_link.txt
 │
 ├── screenshots/
-│   ├── 01_final_wokwi_circuit.png
+│   ├── 01_wokwi_complete_circuit.png
 │   ├── 02_access_granted.png
 │   ├── 03_access_denied.png
 │   ├── 04_security_alert.png
